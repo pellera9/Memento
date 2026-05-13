@@ -9,9 +9,9 @@ dependencies = [
     "chunkr-ai>=0.3.7",
     "colorama==0.4.6",
     "colorlog==6.9.0",
-    "crawl4ai>=0.7.4",
+    "crawl4ai>=0.8.0",
     "docx2markdown==0.1.1",
-    "fastmcp==2.7.0",
+    "fastmcp==3.2.0",
     "ffmpeg-python>=0.2.0",
     "loguru==0.7.3",
     "openai==1.75.0",
@@ -23,5 +23,5 @@ dependencies = [
     "tenacity==9.1.2",
     "tiktoken==0.9.0",
     "xmltodict==0.14.2",
-    "yt-dlp>=2025.8.27",
+    "yt-dlp>=2026.2.21",
 ]
